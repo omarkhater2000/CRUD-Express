@@ -1,0 +1,32 @@
+[
+  {
+    "id": "a029b143-f40b-45e5-9fe8-6388d0f37ce0",
+    "email": "khateromar14@gmail.com",
+    "name": "omar",
+    "age": "25"
+  },
+  {
+    "id": "ec698c75-958f-4326-b44c-f048ae944f59",
+    "email": "Hamza10@gmail.com",
+    "name": "Hamza",
+    "age": "19"
+  },
+  {
+    "id": "bafe4256-216d-4fff-9186-831a2d9f48b3",
+    "email": "khaled14@gmail.com",
+    "name": "khaled",
+    "age": "19"
+  },
+  {
+    "id": "0e13d68f-7e44-4a6f-9861-58891a801c12",
+    "email": "abobaker12@gmail.com",
+    "name": "bekoo",
+    "age": "25"
+  },
+  {
+    "id": "ecaab048-fa79-4bf5-a6c9-3e983ee656df",
+    "email": "hemaa@gmail.com",
+    "name": "Ebrahim",
+    "age": "25"
+  }
+]
